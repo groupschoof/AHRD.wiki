@@ -1,3 +1,7 @@
 h1. AHRD Trainer Function
 
 Providing a set of reference proteins, the AHRD trainer function enables you to estimate the optimal parameters for your data.
+
+Start the trainer with 
+<pre><code>java -Xmx2g -cp ahrd.jar ahrd.controller.Trainer trainer_input.yml</code></pre>
+an example input file can be found here: @./test/resources/trainer_input.yml@
