@@ -1,0 +1,3 @@
+h1. AHRD Trainer Function
+
+Providing a set of reference proteins, the AHRD trainer function enables you to estimate the optimal parameters for your data.
