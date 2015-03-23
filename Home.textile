@@ -1,0 +1,4 @@
+In this Wiki you find the extended manual including documentation on how to use the AHRD evaluator and AHRD trainer functions:
+
+# "AHRD Evaluator":https://github.com/groupschoof/AHRD/wiki/Evaluator-Function
+# "AHRD Trainer":https://github.com/groupschoof/AHRD/wiki/Trainer-Function
